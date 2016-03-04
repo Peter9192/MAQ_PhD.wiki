@@ -20,6 +20,6 @@ For freefilesync there is a tool available (seperate piece of software) that hel
     DISPLAY=:0.0
     30 12 * * * /usr/bin/FreeFileSync /media/peter/Elements/00_Sync/SyncSettings.ffs_batch
 
-The first line is somehow necessary for this to work. Just copy it. The second command would translate to "Open Freefilesync which is located in /usr/bin and run SyncSettings.ffs_batch located in ...." In my case, I have made a separate folder on my backup drive called 00_Sync which contains the backup configuration file, the trash folder and also I configured Freefilesync to make a log file every time it backups, so I can check that it has run.
+The first line is somehow necessary for this to work. Just copy it. The second command would translate to "Open Freefilesync which is located in /usr/bin and run SyncSettings.ffs_batch located in ...." In my case, I have made a separate folder on my backup drive called 00_Sync which contains the backup configuration file, the trash folder, and also I configured Freefilesync to make a log file every time it backups, so I can check that it has run.
 
 Thats it!
